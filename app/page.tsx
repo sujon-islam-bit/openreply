@@ -36,7 +36,7 @@ const faqs: Array<{ q: string; a: React.ReactNode }> = [
       <>
         No. Deploy your own instance first. The public demo shows the interface;
         it is not a hosted automation service. The{" "}
-        <a href={SETUP_DOCS_URL}>setup guide</a> walks through both processes,
+        <a href="/login">setup guide</a> walks through both processes,
         the databases, and your provider choice.
       </>
     ),
@@ -71,8 +71,8 @@ export default function Home() {
             sends them a DM automatically. Free, open source, self-hosted.
           </p>
           <div className="hero-actions">
-            <a className="btn btn-primary btn-lg button-md" href={SETUP_DOCS_URL}>
-              Set up OpenReply <ArrowUpRightIcon />
+            <a className="btn btn-primary btn-lg button-md" href="/login">
+              Open dashboard <ArrowUpRightIcon />
             </a>
             <a className="link button-sm" href="#how">
               See how it works <ArrowDownIcon />
@@ -462,8 +462,8 @@ export default function Home() {
               Clone it, connect Instagram, and write your first reply.
             </p>
             <div className="hero-actions">
-              <a className="btn btn-primary btn-lg button-md" href={SETUP_DOCS_URL}>
-                Set up OpenReply <ArrowUpRightIcon />
+              <a className="btn btn-primary btn-lg button-md" href="/login">
+                Open dashboard <ArrowUpRightIcon />
               </a>
             </div>
           </Reveal>
