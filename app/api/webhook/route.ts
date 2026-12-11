@@ -61,6 +61,8 @@ export async function POST(request: NextRequest) {
     );
   }
 
+  const kinds = JSON.stringify(payload).match(/"(comments|messages|messaging_postbacks|postback)"/g);
+  await prisma.operationalEvent.create({data:{source:"SYSTEM",level:"INFO",message:"Webhook received",payload:{kinds:kinds??[],bodyLength:rawBody.length}}}).catch(()=>{});
   try {
     await processInstagramWebhook({ payload: payload as Parameters<typeof parseCommentEvents>[0], provider: 'META' });
     return NextResponse.json({ success: true });
