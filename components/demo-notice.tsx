@@ -6,7 +6,7 @@ import { DEMO_HOST, isDemoHostname } from "@/lib/env";
 
 const DISMISS_KEY = "openreply:demo-notice-dismissed";
 const SETUP_DOCS_URL =
-  "https://github.com/diwenne/openreply/blob/main/docs/setup.md";
+  "https://github.com/sujon-islam-bit/openreply/blob/main/docs/setup.md";
 
 /// Module-level so both variants agree, and so dismissing survives a
 /// client-side navigation between the landing page and the login page.

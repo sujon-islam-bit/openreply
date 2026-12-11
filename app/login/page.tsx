@@ -9,7 +9,7 @@ import Link from "next/link";
 import { ArrowUpRightIcon, CaretLeftIcon } from "@/components/site/icons";
 import "../site.css";
 
-const GITHUB_URL = "https://github.com/diwenne/openreply";
+const GITHUB_URL = "https://github.com/sujon-islam-bit/openreply";
 const SETUP_DOCS_URL = `${GITHUB_URL}/blob/main/docs/setup.md`;
 
 export async function generateMetadata() {

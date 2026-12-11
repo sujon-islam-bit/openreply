@@ -150,11 +150,7 @@ export default function BrandPage() {
             OpenReply is open source, and the code is free to use under its MIT
             license. The name and logo are separate from the code. You can say
             that you use OpenReply, that your project works with it, or that it
-            is built on OpenReply. For anything unclear, email{" "}
-            <a className="link-strong" href="mailto:diwennee@gmail.com">
-              diwennee@gmail.com
-            </a>
-            .
+            is built on OpenReply.
           </p>
         </div>
         <div>
